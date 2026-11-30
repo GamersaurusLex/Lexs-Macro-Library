@@ -1,5 +1,10 @@
 # Changelog
 
+## 0.1.11
+
+- Added Filtered Shop Restock for PF2e shops using LoboWerewolf Shop.
+- Added an optional tenfold ammunition quantity for restocks.
+
 ## 0.1.10
 
 - Updated **Add Party to Scene** to arrange newly placed party tokens in a

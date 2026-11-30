@@ -5,6 +5,10 @@ entry to a hotbar. Each macro states its system and permission requirements.
 
 Current entries:
 
+- **Filtered Shop Restock** (GM, PF2e, LoboWerewolf Shop) previews filtered
+  compendium stock changes, backs up the shop, and adds the selected quantity.
+  Repeating a confirmed restock adds the quantity again. The optional,
+  default-on ammunition multiplier adds ten times the selected quantity.
 - **Populate Common Divine Spells** for PF2e prepared Divine spellcasters. It
   uses a selected character token when a GM runs it; otherwise it resolves an
   owned eligible character for the player running it.
