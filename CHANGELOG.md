@@ -1,5 +1,9 @@
 # Changelog
 
+## 0.1.12
+
+- Added Random Target Selector with a custom hotbar icon.
+
 ## 0.1.11
 
 - Added Filtered Shop Restock for PF2e shops using LoboWerewolf Shop.

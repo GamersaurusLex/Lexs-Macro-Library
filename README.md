@@ -5,6 +5,8 @@ entry to a hotbar. Each macro states its system and permission requirements.
 
 Current entries:
 
+- **Random Target Selector** chooses a random target from individually selected
+  scene tokens, with shortcuts for all tokens or player characters.
 - **Filtered Shop Restock** (GM, PF2e, LoboWerewolf Shop) previews filtered
   compendium stock changes, backs up the shop, and adds the selected quantity.
   Repeating a confirmed restock adds the quantity again. The optional,
