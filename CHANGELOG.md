@@ -1,5 +1,11 @@
 # Changelog
 
+## 0.1.13
+
+- Added **PF2e HUD** to open the selected token's PF2e HUD directly. Tested with
+  Foundry 14.371 and PF2e HUD 2.57.1. Uses the module's internal diagnostic
+  interface, which may change in future module releases.
+
 ## 0.1.12
 
 - Added Random Target Selector with a custom hotbar icon.

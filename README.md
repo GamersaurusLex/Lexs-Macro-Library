@@ -5,6 +5,12 @@ entry to a hotbar. Each macro states its system and permission requirements.
 
 Current entries:
 
+- **PF2e HUD** (PF2e HUD required) opens the selected token's HUD directly.
+  Select a token, close its actor sheet, and run the macro. Tokens already shown
+  in the persistent HUD remain subject to PF2e HUD's normal eligibility rules.
+  Tested with Foundry 14.371 and PF2e HUD 2.57.1. This uses PF2e HUD's internal
+  diagnostic interface and may require an update after module changes. It
+  restores the prior debug configuration and does not modify actor or token data.
 - **Random Target Selector** chooses a random target from individually selected
   scene tokens, with shortcuts for all tokens or player characters.
 - **Filtered Shop Restock** (GM, PF2e, LoboWerewolf Shop) previews filtered
